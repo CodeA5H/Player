@@ -35,14 +35,14 @@ const NowPlaying: React.FC = () => {
   }
 
   return (
-    <div className="flex flex-col w-full pr-8">
-      <div className="text-[10px] tracking-[0.3em] font-medium text-secondary/60 uppercase mb-8">
+    <div className="flex flex-col w-full md:pr-8">
+      <div className="text-[9px] md:text-[10px] tracking-[0.3em] font-medium text-secondary/60 uppercase mb-3 md:mb-8">
         Now Playing
       </div>
-      <h2 className="text-3xl lg:text-4xl font-bold text-highlight tracking-tight leading-tight mb-4 line-clamp-3">
+      <h2 className="text-xl md:text-3xl lg:text-4xl font-bold text-highlight tracking-tight leading-tight mb-2 md:mb-4 line-clamp-2 md:line-clamp-3">
         {title}
       </h2>
-      <h3 className="text-lg text-secondary/80 tracking-wide font-light">
+      <h3 className="text-sm md:text-lg text-secondary/80 tracking-wide font-light line-clamp-1">
         {author}
       </h3>
     </div>

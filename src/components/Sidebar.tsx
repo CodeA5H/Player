@@ -30,7 +30,7 @@ const Sidebar: React.FC<SidebarProps> = ({
 
   return (
     <div className="flex flex-col h-full w-full">
-      <div className="text-[10px] tracking-[0.3em] font-medium text-secondary/60 uppercase mb-8">
+      <div className="hidden md:block text-[10px] tracking-[0.3em] font-medium text-secondary/60 uppercase mb-8">
         Stations
       </div>
       

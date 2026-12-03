@@ -28,7 +28,7 @@ const Controls: React.FC = () => {
     <div className="flex flex-col w-full">
       
       {/* Progress Bar */}
-      <div className="flex items-center gap-4 text-[10px] text-secondary/60 font-mono font-medium mb-12 w-full">
+      <div className="flex items-center gap-4 text-[10px] text-secondary/60 font-mono font-medium mb-6 md:mb-12 w-full">
         <span className="w-8 text-right">{formatTime(currentTime)}</span>
         
         {/* Fixed height container prevents layout shift */}
@@ -56,7 +56,7 @@ const Controls: React.FC = () => {
       </div>
 
       {/* Main Playback Controls */}
-      <div className="flex items-center justify-center gap-8 mb-10 w-full">
+      <div className="flex items-center justify-center gap-6 md:gap-8 mb-6 md:mb-10 w-full">
         <button 
           onClick={toggleShuffle} 
           className={`transition-colors ${isShuffle ? 'text-highlight' : 'text-primary/60 hover:text-primary'}`}

@@ -22,7 +22,7 @@ const Playlist: React.FC = () => {
   }
 
   return (
-    <div className="flex-1 overflow-y-auto space-y-4 custom-scrollbar pr-4">
+    <div className="flex-1 overflow-y-auto min-h-0 space-y-4 custom-scrollbar pr-4">
       {playlist.map((item, index) => {
         const isActive = index === currentVideoIndex && currentPlaylistId === playingPlaylistId;
         
